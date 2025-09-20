@@ -1,0 +1,135 @@
+#mapCont {
+    border: 5px dashed #69de8c;
+    width: 60rem;
+    height: 31.5rem;
+    position: absolute;
+    left: -8rem;
+    margin: 2rem auto;
+    box-sizing: border-box;
+}
+
+#mapBodyTxt {
+    margin: 0.5rem auto;
+    margin-left: -3.3rem;
+    font-size: 2rem;
+    font-family: "Press Start 2P";
+    text-decoration: underline dashed #69de8c;
+}
+
+#mapSearch {
+    width: 22rem;
+    height: 3rem;
+    margin: 1rem auto 0 auto;
+    margin-left: 2.5rem;
+    border: 2px dashed #69de8c;
+    font-size: 14px;
+    padding: 0.5rem 1rem;
+    background: transparent;
+    color: white;
+    transition: all 0.3s ease;
+    outline: none;
+    box-shadow: 0 0 0 rgba(105, 222, 140, 0);
+    font-family: "Press Start 2P";
+}
+
+#mapSearch::placeholder {
+    color: #aaa;
+    transition: color 0.3s ease;
+    font-family: "Press Start 2P";
+}
+
+#mapSearch:focus {
+    border-bottom-color: #69de8c;
+    box-shadow: 0 6px 15px rgba(105, 222, 140, 0.3);
+    transform: scale(1.03);
+}
+
+#mapSearch:focus::placeholder {
+    color: #69de8c; 
+}
+
+#bt {
+    position: absolute;
+    left: 30rem;
+    top: 4.3rem;
+    width: 10rem;
+    height: 4rem;
+    font-family: "Press Start 2P";
+    border: 3px solid #69de8c;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(105, 222, 140, 0.6);
+    font-family: "Press Start 2P";
+}
+
+#bt:hover,
+#bt:focus {
+    
+    box-shadow: 0 0 20px rgba(105, 222, 140, 0.9), 
+                0 0 30px rgba(105, 222, 140, 0.7);
+    transform: scale(1.02);
+    outline: none;
+}
+
+
+#mapBodyCont {
+    position: absolute;
+    top: 45rem;
+    left: 25rem;
+}
+
+#infoWindow {
+    display: flex;
+    flex-direction: column; /* stack content vertically */
+    align-items: center;    /* center content horizontally */
+    gap: 0.5rem;            /* spacing between child elements */
+    
+    font-family: "Press Start 2P", cursive;
+    background: rgba(0, 0, 0, 0.8); /* semi-transparent black */
+    color: #fff;
+    border: 3px dashed #69de8c;
+    border-radius: 0.5rem;
+    width: 15rem;
+    text-align: center;
+    font-size: 1rem;
+    padding: 1rem;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+#infoWindow:hover {
+    box-shadow: 0 0 20px rgba(105, 222, 140, 0.7), 0 0 40px rgba(105, 222, 140, 0.5);
+    transform: scale(1.02);
+}
+
+#infoWindow h3 {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+}
+
+#infoWindow h4{
+    font-size: 0.8rem;
+}
+
+#closeBtn {
+    font-family: "Press Start 2P";
+    border: 2px solid #69de8c;
+    margin-top: 0.8rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 rgba(105, 222, 140, 0);
+}
+
+#closeBtn:hover, #closeBtn:focus {
+    box-shadow: 0 6px 15px rgba(105, 222, 140, 0.5);
+    transform: scale(1.05);
+    outline: none;
+}

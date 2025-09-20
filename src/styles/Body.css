@@ -1,0 +1,83 @@
+#bodyTxt{
+    margin: -7rem auto; 
+    font-size: 1.3rem;   
+    
+}
+
+#bodyCont{
+    position: absolute;
+    top: 20rem;
+    left: 14rem;
+    font-size: 1.2rem;
+}
+
+#bodySubTxt{
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.7rem;
+    text-decoration: dashed underline #69de8c;
+}
+
+#tcgIcon{
+    position: absolute;
+    left: 48rem;
+    top: 1rem;
+    width: 4rem;
+    height: 4rem;
+    transform: rotate(15deg);
+}
+
+#boardIcon{
+    position: absolute;
+    left: 17rem;
+    top: 1rem;
+    width: 3rem;
+    height: 3rem;
+    transform: rotate(60deg);
+}
+
+.sFont{
+    font-family: "Orbitron";
+    text-shadow: 1px 1px black;
+}
+
+ul{
+    text-align: left;
+}
+
+ul li::marker {
+    color: #69de8c;
+    font-size: 1.2em; /
+}
+
+/* Fade-in animation keyframes (reuse from before) */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+#bodyTxt, #bodyCont, #bodySubTxt, ul li {
+    opacity: 0; 
+    animation: fadeIn 2s ease-in-out forwards; 
+}
+
+
+#bodyTxt {
+    animation-delay: 1.2s;
+}
+
+#bodyCont {
+    animation-delay: 1.6s;
+}
+
+#bodySubTxt {
+    animation-delay: 2s;
+}
+
+ul li {
+    animation-delay: 2.4s; 
+}
+
+ul li:nth-child(2) { animation-delay: 2.6s; }
+ul li:nth-child(3) { animation-delay: 3.0s; }
+ul li:nth-child(4) { animation-delay: 3.4s; }
+
