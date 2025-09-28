@@ -4,7 +4,8 @@ import Footer from "./Footer";
 import tcgIcon from "../icons/cardGame.png";
 import boardIcon from "../icons/boardGame.png";
 import MapBody from "./MapBody";
-import { APIProvider } from "@vis.gl/react-google-maps";
+import GameNews from "./GameNews";
+import ComicNews from "./ComicNews";
 
 function Body(){
 
@@ -26,7 +27,9 @@ function Body(){
                     </ul>
             </div>
             <Footer/>
-           <MapBody/>
+            <MapBody/>
+            <GameNews/>
+            <ComicNews/>
         </>
     );
 }
